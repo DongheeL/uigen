@@ -1,0 +1,87 @@
+- generic:
+  - alert [ref=e1]
+  - generic [active]:
+    - button "Open issues overlay" [ref=e8] [cursor=pointer]:
+      - img [ref=e10]
+      - generic [ref=e12]:
+        - generic [ref=e13]: "0"
+        - generic [ref=e14]: "1"
+      - generic [ref=e15]: Issue
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - navigation [ref=e21]:
+            - button "previous" [disabled] [ref=e22]:
+              - img "previous" [ref=e23]
+            - generic [ref=e25]:
+              - generic [ref=e26]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e27]:
+              - img "next" [ref=e28]
+          - img
+        - generic [ref=e30]:
+          - link "Next.js 15.3.3 (outdated) Turbopack" [ref=e31] [cursor=pointer]:
+            - /url: https://nextjs.org/docs/messages/version-staleness
+            - img [ref=e32]
+            - generic "An outdated version detected (latest is 16.2.4), upgrade is highly recommended!" [ref=e34]: Next.js 15.3.3 (outdated)
+            - generic [ref=e35]: Turbopack
+          - img
+      - generic [ref=e36]:
+        - dialog "Build Error" [ref=e37]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - generic [ref=e41]:
+                - generic [ref=e42]:
+                  - generic [ref=e44]: Build Error
+                  - generic [ref=e45]:
+                    - button "Copy Stack Trace" [ref=e46] [cursor=pointer]:
+                      - img [ref=e47]
+                    - link "Go to related documentation" [ref=e49] [cursor=pointer]:
+                      - /url: https://nextjs.org/docs/messages/module-not-found
+                      - img [ref=e50]
+                    - link "Learn more about enabling Node.js inspector for server code with Chrome DevTools" [ref=e52] [cursor=pointer]:
+                      - /url: https://nextjs.org/docs/app/building-your-application/configuring/debugging#server-side-code
+                      - img [ref=e53]
+                - paragraph [ref=e62]: "Module not found: Can't resolve '@/generated/prisma'"
+              - generic [ref=e64]:
+                - generic [ref=e66]:
+                  - img [ref=e68]
+                  - generic [ref=e72]: ./src/lib/prisma.ts (1:1)
+                  - button "Open in editor" [ref=e73] [cursor=pointer]:
+                    - img [ref=e75]
+                - generic [ref=e77]:
+                  - generic [ref=e78]: Module not found
+                  - generic [ref=e79]: ": Can't resolve"
+                  - text: "'@/generated/prisma' >"
+                  - generic [ref=e80]: 1 |
+                  - text: import
+                  - generic [ref=e81]: "{"
+                  - text: PrismaClient
+                  - generic [ref=e82]: "}"
+                  - text: from "@/generated/prisma";
+                  - generic [ref=e83]: "|"
+                  - text: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  - generic [ref=e84]: 2 |
+                  - generic [ref=e85]: 3 |
+                  - text: const
+                  - generic [ref=e86]: globalForPrisma
+                  - text: =
+                  - generic [ref=e87]: globalThis
+                  - text: as
+                  - generic [ref=e88]: unknown
+                  - text: as
+                  - generic [ref=e89]: "{"
+                  - generic [ref=e90]: 4 |
+                  - generic [ref=e91]: prisma
+                  - text: ": PrismaClient |"
+                  - generic [ref=e92]: undefined
+                  - text: ;
+                  - generic [ref=e93]:
+                    - text: "Import map: aliased to relative './src/generated/prisma' inside of [project]/"
+                    - link "https://nextjs.org/docs/messages/module-not-found" [ref=e94] [cursor=pointer]:
+                      - /url: https://nextjs.org/docs/messages/module-not-found
+            - generic [ref=e95]:
+              - generic [ref=e96]: "1"
+              - generic [ref=e97]: "2"
+        - contentinfo [ref=e98]:
+          - paragraph [ref=e99]: This error occurred during the build process and can only be dismissed by fixing the error.
